@@ -28,7 +28,11 @@
 #include <sys/stat.h>
 #ifdef __APPLE__
 #include <stdbool.h>
+#ifdef DARLING
+#include <xcselect.h>
+#else
 #include <xcselect_private.h>
+#endif
 #endif /* __APPLE__ */
 
 /* not always in <string.h> */
